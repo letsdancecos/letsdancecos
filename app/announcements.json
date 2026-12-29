@@ -1,6 +1,14 @@
 {
   "events": [
     {
+      "id": "0aabdbc9d410353e3529f922b65b6c1a71fc2d62bf26b6cfd6d57d3d259c42b1",
+      "published_at": "2026-12-29T03:13:37+00:00",
+      "title": "New Year’s Holiday Announcement!",
+      "category": "news",
+      "date": "2026-12-29",
+      "details": "Let’s Dance Studios will be OPEN on both New Year’s Eve (December 31) and New Year’s Day (January 1)! We look forward to dancing our way into 2027 with all of you! Happy New Year from the Let’s Dance Studios family! ✨"
+    },
+    {
       "id": "cf37c108d8df1ac3dfe27e4205c525aa8254da7302950737eebcd23d13faef75",
       "published_at": "2026-11-25T04:28:23+00:00",
       "title": "Thanksgiving Studio Closure",

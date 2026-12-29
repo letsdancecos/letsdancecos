@@ -1,6 +1,12 @@
 {
   "initialized": true,
   "posts": {
+    "0aabdbc9d410353e3529f922b65b6c1a71fc2d62bf26b6cfd6d57d3d259c42b1": {
+      "first_seen": "2026-12-29T03:13:53.804721+00:00",
+      "key": "bc210882-86a9-595f-adb6-961d222e0a1a",
+      "reason": "new",
+      "status": "pending"
+    },
     "0bd4a7e3194532b6e310cab1d3cb01c053ab6c4ebc413355b5c0f3f008d70e1b": {
       "completed_at": "2026-10-22T02:08:29.182168+00:00",
       "first_seen": "2026-10-22T02:08:05.111992+00:00",
